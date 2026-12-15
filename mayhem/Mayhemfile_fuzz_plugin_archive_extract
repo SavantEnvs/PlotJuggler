@@ -1,0 +1,9 @@
+project: savantenvs/PlotJuggler
+target: fuzz_plugin_archive_extract
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_plugin_archive_extract/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_plugin_archive_extract
+    libfuzzer: true
+    timeout: 10

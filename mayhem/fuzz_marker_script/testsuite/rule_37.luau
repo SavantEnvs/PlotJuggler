@@ -1,0 +1,1 @@
+local s = series("v") while true do end

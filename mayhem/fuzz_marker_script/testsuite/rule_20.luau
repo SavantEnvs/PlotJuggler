@@ -1,0 +1,1 @@
+when("mode", above(0)):event({ minGap = 0/0 })

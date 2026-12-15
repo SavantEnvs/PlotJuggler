@@ -1,0 +1,5 @@
+# Build context for mayhem/Dockerfile: the full repo incl. .git, minus local build output.
+build/
+mayhem/out/
+/fuzz_*
+**/__pycache__/

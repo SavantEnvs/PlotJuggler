@@ -1,0 +1,1 @@
+when("mode", { test = function() return true end }):event()

@@ -1,0 +1,1 @@
+when("mode"):backgroundColor({ [0] = "transparent" })

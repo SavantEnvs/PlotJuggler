@@ -1,0 +1,1 @@
+when("mode", 3):event()

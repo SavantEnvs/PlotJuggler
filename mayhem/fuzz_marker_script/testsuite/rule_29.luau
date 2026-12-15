@@ -1,0 +1,1 @@
+createVerticalMarker(0, { color = { 1, 0, 0 } })

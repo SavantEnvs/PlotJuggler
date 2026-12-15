@@ -1,0 +1,1 @@
+when("v", between(-math.huge, 2.5)):verticalLine({label="exceeds 2.5", severity="warning", every=true})
